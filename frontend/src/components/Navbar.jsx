@@ -22,7 +22,7 @@ function Navbar() {
 
       {" | "}
 
-      <Link to="/products">Products</Link>
+      <Link to="/products">Products!</Link>
 
       {" | "}
 
